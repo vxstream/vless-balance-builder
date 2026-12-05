@@ -72,11 +72,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.124.255.29",
-            "port": 443,
+            "address": "168.113.189.143",
+            "port": 8452,
             "users": [
               {
-                "id": "629fb9b5-ccef-4b9e-94fa-b9b0f194b49f",
+                "id": "31d2db60-05d1-4665-9b5c-e1cf85c8ea62",
                 "encryption": "none",
                 "level": 0
               }
@@ -85,16 +85,18 @@
         ]
       },
       "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "45.86.66.224",
-          "allowInsecure": false,
+        "network": "xhttp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "gateway.icloud.com",
           "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+          "publicKey": "WjXdoSq4gzIUpdThbjfhoP9AkMidUSWCcDE77CdPrxM",
+          "shortId": "596f5b94",
+          "spiderX": "/",
+          "show": false
+        },
+        "xhttpSettings": {
+          "path": "/fi-stream"
         },
         "sockopt": {
           "mark": 255,
@@ -113,6 +115,46 @@
               "delay": "5-10"
             }
           ]
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": 8,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP310": true
+      }
+    },
+    {
+      "tag": "vless-1",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "193.233.250.187",
+            "port": 2088,
+            "users": [
+              {
+                "id": "3cc13bc8-add7-451c-bb99-4893734559cd",
+                "encryption": "none",
+                "level": 0
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "editorial.lindenmark-studio.de",
+          "fingerprint": "firefox",
+          "publicKey": "wWkb1TkL-4ihlO60tp2WBPBUR7dzyVUJ2skCWeUl2Tw",
+          "shortId": "a56a7af7",
+          "spiderX": "/",
+          "show": false
+        },
+        "grpcSettings": {
+          "serviceName": "cas-fi"
         }
       },
       "mux": {
