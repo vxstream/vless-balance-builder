@@ -73,20 +73,19 @@
         "vnext": [
           {
             "address": "85.198.86.112",
-            "port": 8451,
+            "port": 8452,
             "users": [
               {
                 "id": "31d2db60-05d1-4665-9b5c-e1cf85c8ea62",
                 "encryption": "none",
-                "level": 0,
-                "flow": "xtls-rprx-vision"
+                "level": 0
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "xhttp",
         "security": "reality",
         "realitySettings": {
           "serverName": "gateway.icloud.com",
@@ -96,6 +95,9 @@
           "spiderX": "/",
           "show": false
         },
+        "xhttpSettings": {
+          "path": "/fi-stream"
+        },
         "sockopt": {
           "mark": 255,
           "tcpFastOpen": true,
@@ -114,128 +116,16 @@
             }
           ]
         }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": 8,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP310": true
       }
     },
     {
       "tag": "vless-1",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "pics.plumstatic.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-                "encryption": "none",
-                "level": 0
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "pics.plumstatic.com",
-          "allowInsecure": false,
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        },
-        "xhttpSettings": {
-          "path": "/xh"
-        },
-        "sockopt": {
-          "mark": 255,
-          "tcpFastOpen": true,
-          "tcpKeepAliveIdle": 100,
-          "tcpNoDelay": true,
-          "fragment": {
-            "packets": "tlshello",
-            "length": "100-200",
-            "interval": "10-20"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "10-20",
-              "delay": "5-10"
-            }
-          ]
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": 8,
-        "xudpConcurrency": 16,
-        "xudpProxyUDP310": true
-      }
-    },
-    {
-      "tag": "vless-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "pics.plumstatic.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-                "encryption": "none",
-                "level": 0
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "pics.plumstatic.com",
-          "allowInsecure": false,
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        },
-        "xhttpSettings": {
-          "path": "/xh"
-        },
-        "sockopt": {
-          "mark": 255,
-          "tcpFastOpen": true,
-          "tcpKeepAliveIdle": 100,
-          "tcpNoDelay": true,
-          "fragment": {
-            "packets": "tlshello",
-            "length": "100-200",
-            "interval": "10-20"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "10-20",
-              "delay": "5-10"
-            }
-          ]
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": 8,
-        "xudpConcurrency": 16,
-        "xudpProxyUDP310": true
-      }
-    },
-    {
-      "tag": "vless-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -285,7 +175,7 @@
       }
     },
     {
-      "tag": "vless-4",
+      "tag": "vless-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -343,16 +233,16 @@
       }
     },
     {
-      "tag": "vless-5",
+      "tag": "vless-3",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "37.235.243.133",
-            "port": 443,
+            "address": "94.103.2.241",
+            "port": 500,
             "users": [
               {
-                "id": "6415b812-e509-4f77-9a9b-97eabedcf141",
+                "id": "3ed91dc0-297a-5657-94c8-6fa07525282b",
                 "encryption": "none",
                 "level": 0
               }
@@ -361,16 +251,77 @@
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "xhttp",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "fi-pjdhsoyr.sova.toys",
+          "serverName": "ru2.illusion-vpn.ru",
           "allowInsecure": false,
           "fingerprint": "firefox",
           "alpn": [
             "h2",
             "http/1.1"
           ]
+        },
+        "xhttpSettings": {
+          "path": "/live/seg"
+        },
+        "sockopt": {
+          "mark": 255,
+          "tcpFastOpen": true,
+          "tcpKeepAliveIdle": 100,
+          "tcpNoDelay": true,
+          "fragment": {
+            "packets": "tlshello",
+            "length": "100-200",
+            "interval": "10-20"
+          },
+          "noises": [
+            {
+              "type": "rand",
+              "packet": "10-20",
+              "delay": "5-10"
+            }
+          ]
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": 8,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP310": true
+      }
+    },
+    {
+      "tag": "vless-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "r7.pythonmakemigreat.wiki",
+            "port": 8443,
+            "users": [
+              {
+                "id": "f8d52ece-fad4-478d-875d-df6eed3befa7",
+                "encryption": "none",
+                "level": 0
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cdn.study.golangwikito.cfd",
+          "fingerprint": "ios",
+          "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
+          "shortId": "40a4b9403abe554c",
+          "spiderX": "/",
+          "show": false
+        },
+        "xhttpSettings": {
+          "path": "/"
         },
         "sockopt": {
           "mark": 255,
@@ -404,13 +355,14 @@
       "settings": {
         "vnext": [
           {
-            "address": "37.235.243.193",
+            "address": "78.24.217.106",
             "port": 443,
             "users": [
               {
-                "id": "6415b812-e509-4f77-9a9b-97eabedcf141",
+                "id": "61fcd9f4-bc75-433c-9539-e2e81fde7544",
                 "encryption": "none",
-                "level": 0
+                "level": 0,
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
@@ -420,13 +372,65 @@
         "network": "tcp",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "fi-pjdhsoyr.sova.toys",
+          "serverName": "fast_s212.screw.page",
           "allowInsecure": false,
-          "fingerprint": "firefox",
+          "fingerprint": "edge",
           "alpn": [
             "h2",
             "http/1.1"
           ]
+        },
+        "sockopt": {
+          "mark": 255,
+          "tcpFastOpen": true,
+          "tcpKeepAliveIdle": 100,
+          "tcpNoDelay": true,
+          "fragment": {
+            "packets": "tlshello",
+            "length": "100-200",
+            "interval": "10-20"
+          },
+          "noises": [
+            {
+              "type": "rand",
+              "packet": "10-20",
+              "delay": "5-10"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tag": "vless-7",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "116.206.95.245",
+            "port": 443,
+            "users": [
+              {
+                "id": "868f8edb-1dad-4ce5-bb3a-57eee507650b",
+                "encryption": "none",
+                "level": 0
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "fin2front.alexdevtool.com",
+          "fingerprint": "firefox",
+          "publicKey": "z_h7Mn85wxP3Ysq63sRZqWlvwZ2SzYflUrk9xo6k_WQ",
+          "shortId": "ce720a1e3642f1e3",
+          "spiderX": "/",
+          "show": false
+        },
+        "xhttpSettings": {
+          "path": "/cdn/static/theme.io"
         },
         "sockopt": {
           "mark": 255,
