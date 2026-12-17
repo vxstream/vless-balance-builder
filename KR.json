@@ -72,21 +72,20 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.81.33.91",
-            "port": 443,
+            "address": "edge.fast1984.io",
+            "port": 41612,
             "users": [
               {
-                "id": "152e34a7-25d7-4294-9c00-83e049cf0778",
+                "id": "d088b7ef-c0fb-4e64-9038-6baa3d17b814",
                 "encryption": "none",
-                "level": 0,
-                "flow": "xtls-rprx-vision"
+                "level": 0
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "grpc",
         "security": "reality",
         "realitySettings": {
           "serverName": "fi-1.cdn.fast1984.io",
@@ -96,24 +95,15 @@
           "spiderX": "/",
           "show": false
         },
-        "sockopt": {
-          "mark": 255,
-          "tcpFastOpen": true,
-          "tcpKeepAliveIdle": 100,
-          "tcpNoDelay": true,
-          "fragment": {
-            "packets": "tlshello",
-            "length": "100-200",
-            "interval": "10-20"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "10-20",
-              "delay": "5-10"
-            }
-          ]
+        "grpcSettings": {
+          "serviceName": "grpc"
         }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": 8,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP310": true
       }
     },
     {
