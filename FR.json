@@ -72,11 +72,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "48.102.39.196",
+            "address": "wallweb-europe1-feri.orkant.dev",
             "port": 443,
             "users": [
               {
-                "id": "4dbe2724-a511-45bc-828f-3f5d0b6e3600",
+                "id": "5a35eab4-740e-49dd-851b-a48c1e7bd6d6",
                 "encryption": "none",
                 "level": 0
               }
@@ -85,19 +85,40 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "app2.rooni.dev",
+          "serverName": "wallweb-europe1-feri.orkant.dev",
           "allowInsecure": false,
-          "fingerprint": "firefox",
+          "fingerprint": "chrome",
           "alpn": [
             "h2",
             "http/1.1"
           ]
         },
-        "grpcSettings": {
-          "serviceName": "api.v2.EdgeTransport"
+        "wsSettings": {
+          "path": "/alf-ws-17b2",
+          "headers": {
+            "Host": "wallweb-europe1-feri.orkant.dev"
+          }
+        },
+        "sockopt": {
+          "mark": 255,
+          "tcpFastOpen": true,
+          "tcpKeepAliveIdle": 100,
+          "tcpNoDelay": true,
+          "fragment": {
+            "packets": "tlshello",
+            "length": "100-200",
+            "interval": "10-20"
+          },
+          "noises": [
+            {
+              "type": "rand",
+              "packet": "10-20",
+              "delay": "5-10"
+            }
+          ]
         }
       },
       "mux": {
@@ -109,206 +130,6 @@
     },
     {
       "tag": "vless-1",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "94.159.117.207",
-            "port": 443,
-            "users": [
-              {
-                "id": "e5026f6b-8e51-0061-b1ca-686110bac2b8",
-                "encryption": "none",
-                "level": 0,
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "play1.snailwar.ru",
-          "fingerprint": "chrome",
-          "publicKey": "4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc",
-          "shortId": "e7c41a90",
-          "spiderX": "/",
-          "show": false
-        },
-        "sockopt": {
-          "mark": 255,
-          "tcpFastOpen": true,
-          "tcpKeepAliveIdle": 100,
-          "tcpNoDelay": true,
-          "fragment": {
-            "packets": "tlshello",
-            "length": "100-200",
-            "interval": "10-20"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "10-20",
-              "delay": "5-10"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "tag": "vless-2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "94.159.117.207",
-            "port": 443,
-            "users": [
-              {
-                "id": "e5026f6b-8e51-0061-b1ca-686110bac2b8",
-                "encryption": "none",
-                "level": 0,
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "play1.snailwar.ru",
-          "fingerprint": "android",
-          "publicKey": "4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc",
-          "shortId": "e7c41a90",
-          "spiderX": "/",
-          "show": false
-        },
-        "sockopt": {
-          "mark": 255,
-          "tcpFastOpen": true,
-          "tcpKeepAliveIdle": 100,
-          "tcpNoDelay": true,
-          "fragment": {
-            "packets": "tlshello",
-            "length": "100-200",
-            "interval": "10-20"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "10-20",
-              "delay": "5-10"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "tag": "vless-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "94.159.117.207",
-            "port": 443,
-            "users": [
-              {
-                "id": "e5026f6b-8e51-0061-b1ca-686110bac2b8",
-                "encryption": "none",
-                "level": 0,
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "play1.snailwar.ru",
-          "fingerprint": "edge",
-          "publicKey": "4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc",
-          "shortId": "e7c41a90",
-          "spiderX": "/",
-          "show": false
-        },
-        "sockopt": {
-          "mark": 255,
-          "tcpFastOpen": true,
-          "tcpKeepAliveIdle": 100,
-          "tcpNoDelay": true,
-          "fragment": {
-            "packets": "tlshello",
-            "length": "100-200",
-            "interval": "10-20"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "10-20",
-              "delay": "5-10"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "tag": "vless-4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "94.159.117.207",
-            "port": 443,
-            "users": [
-              {
-                "id": "e5026f6b-8e51-0061-b1ca-686110bac2b8",
-                "encryption": "none",
-                "level": 0,
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "play1.snailwar.ru",
-          "fingerprint": "qq",
-          "publicKey": "4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc",
-          "shortId": "e7c41a90",
-          "spiderX": "/",
-          "show": false
-        },
-        "sockopt": {
-          "mark": 255,
-          "tcpFastOpen": true,
-          "tcpKeepAliveIdle": 100,
-          "tcpNoDelay": true,
-          "fragment": {
-            "packets": "tlshello",
-            "length": "100-200",
-            "interval": "10-20"
-          },
-          "noises": [
-            {
-              "type": "rand",
-              "packet": "10-20",
-              "delay": "5-10"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "tag": "vless-5",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -370,7 +191,7 @@
       }
     },
     {
-      "tag": "vless-6",
+      "tag": "vless-2",
       "protocol": "vless",
       "settings": {
         "vnext": [
